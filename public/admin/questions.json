@@ -1,0 +1,28 @@
+{
+  "questions": [
+    {
+      "text": "Walk me through a production issue you solved and how you identified the root cause.",
+      "type": "technical"
+    },
+    {
+      "text": "How do you structure a React application for scalability in a growing team?",
+      "type": "technical"
+    },
+    {
+      "text": "How do you design API contracts between frontend and backend teams?",
+      "type": "technical"
+    },
+    {
+      "text": "Explain a MongoDB indexing strategy you have used for performance optimization.",
+      "type": "technical"
+    },
+    {
+      "text": "If a project deadline is reduced by half, how would you reprioritize delivery?",
+      "type": "logical"
+    },
+    {
+      "text": "Choose the best API method for updating a resource partially: A) GET B) POST C) PATCH D) DELETE",
+      "type": "mcq"
+    }
+  ]
+}
